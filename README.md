@@ -1,4 +1,4 @@
-## Hey, I'm 2132223011 👋
+## Hey, I'm lshong 👋
 
 I'm curious about how chatbots respond and how a few lines of JavaScript can bring a page to life.
 
@@ -8,7 +8,7 @@ I'm curious about how chatbots respond and how a few lines of JavaScript can bri
 
 ```js
 const profile = {
-  handle: "2132223011",
+  nickname: "lshong",
   exploring: ["AI agents", "Web animation"],
   idea: "Make a chatbot that reacts in motion",
   onMessage: () => "👋"
