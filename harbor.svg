@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
-<title>2132223011 — Lighthouse at dusk</title>
+<title>Lighthouse at dusk</title>
 <defs>
 <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101736"/><stop offset=".6" stop-color="#36518a"/><stop offset="1" stop-color="#ffa682"/></linearGradient>
 <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#41769a"/><stop offset="1" stop-color="#101c39"/></linearGradient>
@@ -15,5 +15,5 @@
 <path fill="#111b35" d="M868 300L922 269 944 235 966 229 980 203 1048 206 1090 181 1200 170V285Q1200 300 1185 300Z"/>
 <path fill="#fff2d5" d="M985 103H1011L1024 211H972Z"/><path fill="#df6259" d="M982 130H1014L1017 155H979Z"/><path fill="#223052" opacity=".6" d="M998 103H1011L1024 211H998Z"/>
 <path fill="#141e39" d="M978 98H1018V105H978ZM981 76L998 61 1015 76ZM986 76H1010V99H986Z"/><path fill="#ffe8a0" d="M990 78H1006V96H990Z"/><path stroke="#101832" stroke-width="5" d="M996 169v11M997 111v9"/>
-<g font-family="Arial, sans-serif" fill="#fff"><text x="68" y="133" font-size="76" font-weight="700" letter-spacing="-3">2132223011</text><text x="73" y="177" font-size="20" letter-spacing="5">HELLO, WORLD.</text></g>
+<g font-family="Arial, sans-serif" fill="#fff"><text x="68" y="133" font-size="76" font-weight="700" letter-spacing="-3">Hello, world.</text><text x="73" y="177" font-size="20" letter-spacing="5">LIGHTHOUSE AT DUSK</text></g>
 </svg>
